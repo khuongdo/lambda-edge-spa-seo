@@ -1,0 +1,24 @@
+# Copy this file to terraform.tfvars and update with your values
+
+# S3 bucket name (must be globally unique)
+s3_bucket_name = "my-spa-seo-bucket-12345"
+
+# Project name (used for resource naming)
+project_name = "my-spa-seo"
+
+# Environment
+environment = "production"
+
+# AWS region (CloudFront is global but some resources need a region)
+aws_region = "us-east-1"
+
+# CloudFront price class
+# PriceClass_100: US, Canada, Europe
+# PriceClass_200: US, Canada, Europe, Asia, Middle East, Africa
+# PriceClass_All: All edge locations
+cloudfront_price_class = "PriceClass_100"
+
+# Optional: Custom domain configuration
+# Uncomment and configure if using custom domain
+# acm_certificate_arn = "arn:aws:acm:us-east-1:ACCOUNT_ID:certificate/CERT_ID"
+# domain_aliases = ["www.example.com", "example.com"]

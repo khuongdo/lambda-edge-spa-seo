@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Example SPA</title>
+  <meta name="description" content="Example single page application">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      padding: 40px;
+    }
+
+    h1 {
+      color: #667eea;
+      margin-bottom: 20px;
+      font-size: 2.5em;
+    }
+
+    .info {
+      background: #f7fafc;
+      border-left: 4px solid #667eea;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 4px;
+    }
+
+    .info h3 {
+      color: #667eea;
+      margin-bottom: 10px;
+    }
+
+    .status {
+      padding: 10px;
+      background: #e6fffa;
+      border: 1px solid #81e6d9;
+      border-radius: 4px;
+      margin: 10px 0;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #667eea;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      margin: 10px 5px;
+      transition: background 0.3s;
+    }
+
+    .button:hover {
+      background: #5568d3;
+    }
+
+    code {
+      background: #f7fafc;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Courier New', monospace;
+      color: #e53e3e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🚀 Example SPA</h1>
+
+    <div class="info">
+      <h3>Lambda@Edge SEO Solution</h3>
+      <p>
+        This is an example Single Page Application demonstrating the Lambda@Edge SEO solution.
+        When bots visit this page, they receive dynamically injected meta tags for proper
+        SEO and social media sharing.
+      </p>
+    </div>
+
+    <div class="status">
+      <strong>Status:</strong> <span id="bot-status">Detecting...</span>
+    </div>
+
+    <div id="app"></div>
+
+    <div style="margin-top: 30px;">
+      <a href="https://github.com/khuongdo/lambda-edge-spa-seo" class="button" target="_blank">
+        View on GitHub
+      </a>
+      <a href="https://khuonglab.dev/posts/lambda-edge-spa-seo-ogp/" class="button" target="_blank">
+        Read Guide
+      </a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
